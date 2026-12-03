@@ -26,23 +26,13 @@ I can design and ship features like entertainment mini-apps, real-time multiplay
 ### GitHub Stats
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://githubstudio.sylvenos.com/api/contributions?username=bunsalcoder&theme=transparent&bg=00000000&fg=ffffff&muted=8b949e&accent=ffffff&title_color=ffffff&value_color=ffffff&border_width=0&hide_subtitle=true&heat_colors=21262d,0e4429,006d32,26a641,39d353" />
-    <img src="https://githubstudio.sylvenos.com/api/contributions?username=bunsalcoder&theme=default&border_width=0&hide_subtitle=true" alt="Contribution graph" width="100%" />
-  </picture>
-</div>
 
-<br>
+[![bunsalcoder stats](https://github-stats-extended.vercel.app/api?username=bunsalcoder&show_icons=true&theme=github_dark&hide_border=true&bg_color=00000000&title_color=ffffff&rank_icon=github&hide=contribs#gh-dark-mode-only)](https://github.com/bunsalcoder)
+[![top languages](https://github-stats-extended.vercel.app/api/top-langs/?username=bunsalcoder&layout=compact&theme=github_dark&hide_border=true&bg_color=00000000&title_color=ffffff&hide=html,css,scss&langs_count=6#gh-dark-mode-only)](https://github.com/bunsalcoder)
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=bunsalcoder&show_icons=true&hide_border=true&rank_icon=github&hide=stars,commits,issues,contribs&show=contributions,prs_merged&bg_color=00000000&title_color=ffffff&text_color=ffffff&icon_color=ffffff&ring_color=ffffff" />
-    <img height="150" src="https://github-stats-extended.vercel.app/api?username=bunsalcoder&show_icons=true&hide_border=true&rank_icon=github&hide=stars,commits,issues,contribs&show=contributions,prs_merged&bg_color=00000000&title_color=24292f&text_color=24292f&icon_color=24292f&ring_color=24292f" alt="bunsalcoder stats" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=bunsalcoder&layout=compact&hide_border=true&hide=html,css,scss&langs_count=6&bg_color=00000000&title_color=ffffff&text_color=ffffff" />
-    <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=bunsalcoder&layout=compact&hide_border=true&hide=html,css,scss&langs_count=6&bg_color=00000000&title_color=24292f&text_color=24292f" alt="top languages" />
-  </picture>
+[![bunsalcoder stats](https://github-stats-extended.vercel.app/api?username=bunsalcoder&show_icons=true&theme=default&hide_border=true&bg_color=00000000&rank_icon=github&hide=contribs#gh-light-mode-only)](https://github.com/bunsalcoder)
+[![top languages](https://github-stats-extended.vercel.app/api/top-langs/?username=bunsalcoder&layout=compact&theme=default&hide_border=true&bg_color=00000000&hide=html,css,scss&langs_count=6#gh-light-mode-only)](https://github.com/bunsalcoder)
+
 </div>
 
 ---
