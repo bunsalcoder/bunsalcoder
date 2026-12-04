@@ -4,13 +4,25 @@
 
 **Software Engineer · Full-Stack Engineer**
 
-<a href="https://t.me/+85581327344"><img src="https://img.icons8.com/fluency/48/telegram-app.png" alt="Telegram" height="36" width="36"/></a>
-&nbsp;&nbsp;&nbsp;
-<a href="https://www.linkedin.com/in/bunsal-hul-ba1a8b297"><img src="https://img.icons8.com/fluency/48/linkedin.png" alt="LinkedIn" height="36" width="36"/></a>
-&nbsp;&nbsp;&nbsp;
-<a href="mailto:hul.bunsal@gmail.com"><img src="https://img.icons8.com/fluency/48/gmail.png" alt="Email" height="36" width="36"/></a>
-&nbsp;&nbsp;&nbsp;
-<a href="https://pay.ababank.com/Xfv4PmyKVEf7wgnq9"><img src="https://img.icons8.com/fluency/48/coffee-to-go.png" alt="Support" height="36" width="36"/></a>
+<table align="center">
+  <tr>
+    <td align="center">
+      <a href="https://t.me/+85581327344"><img src="https://img.icons8.com/fluency/48/telegram-app.png" alt="Telegram" height="36" width="36" /></a>
+    </td>
+    <td width="16"></td>
+    <td align="center">
+      <a href="https://www.linkedin.com/in/bunsal-hul-ba1a8b297"><img src="https://img.icons8.com/fluency/48/linkedin.png" alt="LinkedIn" height="36" width="36" /></a>
+    </td>
+    <td width="16"></td>
+    <td align="center">
+      <a href="mailto:hul.bunsal@gmail.com"><img src="https://img.icons8.com/fluency/48/gmail.png" alt="Email" height="36" width="36" /></a>
+    </td>
+    <td width="16"></td>
+    <td align="center">
+      <a href="https://pay.ababank.com/Xfv4PmyKVEf7wgnq9"><img src="https://img.icons8.com/fluency/48/coffee-to-go.png" alt="Support" height="36" width="36" /></a>
+    </td>
+  </tr>
+</table>
 
 </div>
 
@@ -26,13 +38,14 @@ I can design and ship features like entertainment mini-apps, real-time multiplay
 ### GitHub Stats
 
 <div align="center">
-
-[![bunsalcoder stats](https://github-stats-extended.vercel.app/api?username=bunsalcoder&show_icons=true&theme=github_dark&hide_border=true&bg_color=00000000&title_color=ffffff&rank_icon=github&hide=contribs#gh-dark-mode-only)](https://github.com/bunsalcoder)
-[![top languages](https://github-stats-extended.vercel.app/api/top-langs/?username=bunsalcoder&layout=compact&theme=github_dark&hide_border=true&bg_color=00000000&title_color=ffffff&hide=html,css,scss&langs_count=6#gh-dark-mode-only)](https://github.com/bunsalcoder)
-
-[![bunsalcoder stats](https://github-stats-extended.vercel.app/api?username=bunsalcoder&show_icons=true&theme=default&hide_border=true&bg_color=00000000&rank_icon=github&hide=contribs#gh-light-mode-only)](https://github.com/bunsalcoder)
-[![top languages](https://github-stats-extended.vercel.app/api/top-langs/?username=bunsalcoder&layout=compact&theme=default&hide_border=true&bg_color=00000000&hide=html,css,scss&langs_count=6#gh-light-mode-only)](https://github.com/bunsalcoder)
-
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=bunsalcoder&show_icons=true&theme=github_dark&hide_border=true&bg_color=00000000&title_color=ffffff&text_color=c9d1d9&icon_color=58a6ff&ring_color=58a6ff&rank_icon=github&hide=contribs" />
+    <img height="165" src="https://github-stats-extended.vercel.app/api?username=bunsalcoder&show_icons=true&theme=default&hide_border=true&bg_color=00000000&rank_icon=github&hide=contribs" alt="bunsalcoder stats" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=bunsalcoder&layout=compact&theme=github_dark&hide_border=true&bg_color=00000000&title_color=ffffff&text_color=c9d1d9&hide=html%2Ccss%2Cscss&langs_count=6" />
+    <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=bunsalcoder&layout=compact&theme=default&hide_border=true&bg_color=00000000&hide=html%2Ccss%2Cscss&langs_count=6" alt="top languages" />
+  </picture>
 </div>
 
 ---
